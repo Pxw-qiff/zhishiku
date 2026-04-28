@@ -1,0 +1,12 @@
+# Obsidian
+.obsidian/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large binary files (add specific patterns as needed)
+*.pdf
+*.zip
+*.tar.gz

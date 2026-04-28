@@ -1,0 +1,45 @@
+
+=== 后端开发 ===
+  Go/ (4 docs, idx=True)
+  Java与Spring/ (2 docs, idx=True)
+  Python/ (14 docs, idx=True)
+  Redis与消息队列/ (3 docs, idx=True)
+  多媒体处理/ (4 docs, idx=True)
+  文件与存储/ (5 docs, idx=True)
+  系统与性能/ (8 docs, idx=True)
+  网络与爬虫/ (15 docs, idx=True)
+  账号与注册/ (3 docs, idx=True)
+  [remaining files in root: 0]
+
+=== 问题解决 ===
+  AI服务集成/ (15 docs, idx=True)
+  Ask-CT项目/ (7 docs, idx=True)
+  Claude设计系统/ (6 docs, idx=True)
+  Flickr图片系统/ (4 docs, idx=True)
+  Hermes-Agent项目/ (7 docs, idx=True)
+  Mem0记忆系统/ (6 docs, idx=True)
+  PDF处理系统/ (3 docs, idx=True)
+  PPT-AI-Bot项目/ (8 docs, idx=True)
+  YouTube下载系统/ (17 docs, idx=True)
+  业务架构实践/ (12 docs, idx=True)
+  任务编排与状态/ (6 docs, idx=True)
+  定价与计费/ (6 docs, idx=True)
+  数据处理/ (8 docs, idx=True)
+  直播与视频处理/ (7 docs, idx=True)
+  账号与注册系统/ (7 docs, idx=True)
+  通信与协议/ (3 docs, idx=True)
+  [remaining files in root: 0]
+
+=== 架构设计 ===
+  API与网关/ (6 docs, idx=True)
+  业务模式/ (7 docs, idx=True)
+  分布式系统/ (5 docs, idx=True)
+  并发与调度/ (12 docs, idx=True)
+  项目架构/ (8 docs, idx=True)
+  [remaining files in root: 0]
+
+=== AI与机器学习 ===
+  Agent与工具/ (8 docs, idx=True)
+  Prompt与生成/ (5 docs, idx=True)
+  模型与推理/ (1 docs, idx=True)
+  [remaining files in root: 0]

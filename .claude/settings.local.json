@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd:*)",
+      "Write",
+      "Edit",
+      "Read(C:\\Users\\pxw\\.claude\\skills\\ui-ux-pro-max\\data\\charts.csv)",
+      "Bash(dir:*)",
+      "WebFetch",
+      "Bash(ls:*)",
+      "Bash(mkdir:*)",
+      "mcp__web-search-prime__web_search_prime",
+      "Bash(git clone *)"
+    ],
+    "deny": [],
+    "ask": []
+  },
+  "alwaysThinkingEnabled": true
+}
