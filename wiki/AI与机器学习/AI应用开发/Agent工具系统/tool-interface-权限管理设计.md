@@ -998,3 +998,7 @@ type RulePattern = {
 - **安全意识**：了解常见安全威胁和防护措施
 - **AST解析经验**：理解抽象语法树和代码分析
 - **用户交互设计**：权限请求的UX设计经验
+
+## 相关页面
+
+- [[langchain4j-tools]] — LangChain4j @Tool 注解工具调用（Java 框架级实现）

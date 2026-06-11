@@ -1147,3 +1147,7 @@ class GracefulShutdown {
 - **IPC通信**：了解进程间通信的各种方式和适用场景
 - **资源管理**：文件锁、内存管理、连接池等资源协调经验
 - **终端工具**：tmux、screen等终端多窗格工具的使用和API
+
+## 相关页面
+
+- [[langchain4j-agents]] — LangChain4j 多 Agent 编排（Java 声明式注解方式）
